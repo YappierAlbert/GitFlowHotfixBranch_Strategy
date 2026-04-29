@@ -1,0 +1,30 @@
+<html>
+    <script>
+        var tes = () =>{
+            let tabel = document.getElementById("myTable")
+            let baris = document.createElement("tr")
+            for (let i = 0; i < 3; i++) {
+                let isi = prompt("Masukkan isi kolom - "+(i+1))
+                let kolom = document.createElement("td")
+                kolom.textContent = isi
+                baris.appendChild(kolom)
+            }
+            tabel.appendChild(baris)
+        } 
+    </script>
+    <body>
+            <button onclick="tes()">Add Row</button>
+            <table id='myTable' border="1">
+                <tr>
+                    <td>A</td>
+                    <td>B</td>
+                    <td>C</td>
+                </tr>
+                <tr>
+                    <td>D</td>
+                    <td>E</td>
+                    <td>F</td>
+                </tr>
+            </table>
+    </body>
+</html>
